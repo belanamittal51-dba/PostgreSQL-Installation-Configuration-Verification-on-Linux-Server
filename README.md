@@ -2,6 +2,11 @@
 
 **Beginner-to-intermediate practical** using AWS EC2, Amazon Linux 2023, MobaXterm and PostgreSQL 17.
 
+## Main project link
+**Canonical source repository:** https://github.com/belanamittal51-dba/PostgreSQL-Installation-Configuration-Verification-on-Linux-Server
+
+Keep GitHub as the main source of truth. The other platform links below let you open or import this same project; they do not automatically synchronize changes unless you configure each platform's own integration.
+
 ## Objectives
 - Record Linux OS, hostname, IP, CPU, RAM and disk details.
 - Install PostgreSQL 17 using Amazon Linux 2023 packages.
@@ -16,6 +21,18 @@
 - docs/guide-content.md — practical guide and screenshot checklist.
 - screenshots/evidence/README.md — instructions for adding your own evidence.
 - Add the editable Word guide under docs/ and your own screenshots under screenshots/evidence/.
+
+## Open this project on other platforms
+
+| Platform | Project link / action |
+|---|---|
+| Google Colab | [Open notebook directly from this GitHub repository](https://colab.research.google.com/github/belanamittal51-dba/PostgreSQL-Installation-Configuration-Verification-on-Linux-Server/blob/main/notebooks/PostgreSQL_Project_Overview.ipynb) |
+| Kaggle | [Open Kaggle](https://www.kaggle.com/code) → Create New Notebook → Import Notebook; use the notebook file from this repository. |
+| GitLab | [Import project](https://gitlab.com/projects/new#import_project) → Repository by URL → paste the GitHub repository URL above. |
+| Bitbucket | [Import repository](https://bitbucket.org/repo/import) → paste the GitHub repository URL above and follow Bitbucket's prompts. |
+| Google Drive | [Open Drive](https://drive.google.com/) → New → Folder; upload the Word guide and ZIP there, then add the GitHub URL in a link document. |
+
+**Note:** These are platform launch/import links, not proof that a separate account has been connected. Sign in to each service and complete its import/upload steps. Google Drive, Colab and Kaggle do not automatically mirror GitHub files.
 
 ## Quick start (Amazon Linux 2023)
 Run on your EC2 instance through MobaXterm:
