@@ -1,0 +1,8 @@
+*.pem
+.env
+*.key
+.aws/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

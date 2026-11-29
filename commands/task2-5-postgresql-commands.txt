@@ -1,0 +1,29 @@
+# Amazon Linux 2023 - PostgreSQL 17
+sudo dnf update -y
+sudo dnf list 'postgresql17*'
+sudo dnf install -y postgresql17 postgresql17-server
+psql --version
+
+# Initialize only once on a new, empty cluster
+sudo postgresql-setup --initdb
+sudo systemctl enable --now postgresql
+sudo systemctl status postgresql
+ps -ef | grep '[p]ostgres'
+sudo systemctl is-enabled postgresql
+
+# Connect
+sudo -iu postgres psql
+# Inside psql:
+SELECT version();
+\l
+\du
+\conninfo
+\q
+
+# Configuration paths and selected settings
+sudo -iu postgres psql -c "SHOW config_file;"
+sudo -iu postgres psql -c "SHOW hba_file;"
+sudo -iu postgres psql -c "SHOW ident_file;"
+sudo -iu postgres psql -c "SHOW listen_addresses;"
+sudo -iu postgres psql -c "SHOW port;"
+sudo -iu postgres psql -c "SHOW max_connections;"
